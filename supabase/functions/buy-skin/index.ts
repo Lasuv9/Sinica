@@ -11,6 +11,7 @@ const SKIN_PRICES: Record<string, number> = {
   chekushka: 500,
   melstroy: 1500,
   'ogr-mag': 2000,
+  'fire-bird': 10000,
 }
 
 serve(async (req) => {

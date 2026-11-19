@@ -1506,3 +1506,53 @@ button, a, img {
     animation: none !important;
   }
 }
+
+
+/* Fire-bird tap effect — only when skin equipped, on demand */
+.bird-container.fire-skin {
+  overflow: visible;
+}
+
+.fire-flame {
+  position: absolute;
+  bottom: 8%;
+  width: 14px;
+  height: 22px;
+  margin-left: -7px;
+  border-radius: 50% 50% 40% 40%;
+  pointer-events: none;
+  z-index: 5;
+  background: radial-gradient(
+    ellipse at 50% 80%,
+    #fff7ed 0%,
+    #fdba74 25%,
+    #f97316 55%,
+    #ef4444 80%,
+    transparent 100%
+  );
+  box-shadow: 0 0 10px rgba(249, 115, 22, 0.55);
+  transform-origin: 50% 100%;
+  animation: fire-rise 0.55s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes fire-rise {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(0, 6px, 0) scale(0.55);
+  }
+  35% {
+    opacity: 1;
+    transform: translate3d(0, -18px, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -52px, 0) scale(1.25);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fire-flame {
+    animation-duration: 0.25s;
+  }
+}

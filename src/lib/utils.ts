@@ -96,6 +96,13 @@ export const SKINS = [
     usdPrice: 2,
     exclusive: true,
   },
+  {
+    id: 'fire-bird',
+    name: 'Огненная Синица',
+    image: '/images/skins/fire-bird.png',
+    price: 10000,
+    description: 'Пылающая синица · 10K монет',
+  },
 ] as Skin[]
 
 export function getSkinImage(skinId: string, fatLevel: number): string {
